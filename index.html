@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cool Winter Picks — Skincare, Makeup, Batik &amp; Linen</title>
+<meta name="claude:search" content="Halaman link affiliate pribadi berisi skincare, makeup, batik, dan kemeja katun atau linen yang dikurasi untuk warna kulit cool true winter. Pengunjung memfilter produk per kategori dan melihat palet warna. Tampilan dingin dan bersih dengan navy, putih es, dan magenta, mirip halaman link-in-bio atau katalog kurasi pribadi.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F9FD;--surface:#FFFFFF;--ink:#0B1B3A;--muted:#55627D;--line:#D9E4F2;
+  --accent:#C2185B;--accent-ink:#FFFFFF;--ice:#DCEBFA;--navy:#0B1B3A;
+  --serif:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#09112A;--surface:#111C3B;--ink:#EEF4FC;--muted:#9FB0CC;--line:#243457;
+  --accent:#F0529C;--accent-ink:#0B1B3A;--ice:#16264A;--navy:#EEF4FC;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#09112A;--surface:#111C3B;--ink:#EEF4FC;--muted:#9FB0CC;--line:#243457;--accent:#F0529C;--accent-ink:#0B1B3A;--ice:#16264A;--navy:#EEF4FC;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.logo{font-family:var(--serif);font-weight:600;font-size:1.15rem;text-decoration:none}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:.88rem;overflow-x:auto}
+nav ul a{text-decoration:none;color:var(--muted);white-space:nowrap}
+nav ul a:hover{color:var(--accent)}
+.hero{padding:64px 0 48px;display:grid;gap:32px;grid-template-columns:1.2fr .8fr;align-items:center}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;margin:.4rem 0 1rem}
+h1 em{color:var(--accent)}
+.lead{color:var(--muted);max-width:520px;margin:0 0 24px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;border:1.5px solid var(--accent);background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.portrait{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:linear-gradient(160deg,var(--ice),#F6D5E8 55%,#CDE6F7);display:grid;place-items:center;text-align:center;color:var(--navy);padding:20px;border:1px solid var(--line)}
+.portrait small{display:block;font-size:.8rem;opacity:.75;margin-top:6px}
+.portrait b{font-family:var(--serif);font-size:1.4rem;font-weight:500}
+section{padding:48px 0}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.6rem,4vw,2.2rem);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 24px;max-width:600px}
+.note{background:var(--ice);border-radius:14px;padding:14px 18px;font-size:.9rem;color:var(--ink);margin-bottom:24px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.chip{font:inherit;font-size:.88rem;font-weight:500;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{aspect-ratio:1/1;display:grid;place-items:center;font-size:2.6rem}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.tag{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.card h3{font-size:1rem;margin:0;line-height:1.35}
+.card p{font-size:.84rem;color:var(--muted);margin:0 0 10px}
+.card .btn{margin-top:auto;text-align:center;padding:9px 14px;font-size:.85rem}
+.empty{color:var(--muted);padding:24px 0}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px}
+.sw{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--surface);font-size:.8rem}
+.sw i{display:block;height:64px}
+.sw span{display:block;padding:8px 10px;color:var(--muted)}
+.sw b{display:block;color:var(--ink);font-weight:600}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.box h3{margin:0 0 6px;font-family:var(--serif);font-weight:500;font-size:1.2rem}
+.box p,.box li{color:var(--muted);font-size:.92rem;margin:0}
+.box ul{margin:0;padding-left:18px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:8px}
+.meta div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:.82rem;color:var(--muted)}
+.meta b{display:block;color:var(--ink);font-size:.95rem;font-weight:600}
+footer{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--muted);font-size:.85rem;text-align:center}
+footer .links{display:flex;gap:18px;justify-content:center;margin-bottom:12px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:40px}.portrait{max-width:260px;margin:0 auto;order:-1}nav ul{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top" id="logo">Cool<span>Winter</span>Picks</a>
+  <ul>
+    <li><a href="#produk">Produk</a></li>
+    <li><a href="#warna">Palet Warna</a></li>
+    <li><a href="#tentang">Tentang</a></li>
+    <li><a href="#kontak">Kontak</a></li>
+  </ul>
+</div></nav>
+
+<header class="wrap hero" id="top">
+  <div>
+    <div class="eyebrow">Cool True Winter ❄️</div>
+    <h1>Pilihan yang beneran <em>cocok</em> buat kulit dingin &amp; kontras tinggi.</h1>
+    <p class="lead">Skincare, makeup, batik, dan kemeja katun atau linen yang aku pakai sendiri, semuanya sudah aku sesuaikan dengan undertone dan palet warna cool true winter.</p>
+    <div class="btns">
+      <a class="btn" href="#produk">Lihat semua pilihan</a>
+      <a class="btn ghost" href="#warna">Palet warnaku</a>
+    </div>
+  </div>
+  <div class="portrait" role="img" aria-label="Tempat foto profil">
+    <div><b>Taruh fotomu di sini</b><small>ganti blok ini dengan tag &lt;img&gt;</small></div>
+  </div>
+</header>
+
+<main class="wrap">
+<section id="produk">
+  <h2>Produk pilihanku</h2>
+  <p class="sub">Semua link aku kurasi dari toko resmi supaya produknya original.</p>
+  <div class="note">Link di halaman ini adalah link affiliate. Kalau kamu checkout lewat link ini, aku dapat komisi kecil tanpa biaya tambahan buatmu. Tetap belanja dengan bijak ya ♡</div>
+  <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="warna">
+  <h2>Palet warna cool true winter</h2>
+  <p class="sub">Warna dingin, jernih, dan kontras tinggi. Hindari warna yang kusam, kuning, atau oranye hangat.</p>
+  <div class="swatches" id="swatches"></div>
+  <div class="two" style="margin-top:20px">
+    <div class="box"><h3>Tips batik</h3><p>Pilih batik dengan dasar navy, indigo, hitam, atau putih bersih dengan motif kontras. Hindari soga cokelat hangat yang membuat wajah tampak pucat.</p></div>
+    <div class="box"><h3>Tips katun &amp; linen</h3><p>Putih optik, navy, biru es, dan merah burgundy paling aman. Warna krem atau off-white kekuningan sebaiknya dilewati.</p></div>
+  </div>
+</section>
+
+<section id="tentang">
+  <h2>Tentang aku</h2>
+  <div class="two">
+    <div class="box">
+      <h3>Halo, aku <span data-name>Namamu</span></h3>
+      <p>Tulis cerita singkatmu di sini: kenapa kamu mulai berbagi rekomendasi, bagaimana kamu menemukan palet warnamu, dan apa yang membuat kurasi ini berbeda.</p>
+    </div>
+    <div class="box">
+      <h3>Profil singkat</h3>
+      <div class="meta">
+        <div>Season<b>Cool True Winter</b></div>
+        <div>Undertone<b>Cool</b></div>
+        <div>Tipe kulit<b>Isi sendiri</b></div>
+        <div>Ukuran baju<b>Isi sendiri</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontak">
+  <h2>Kerja sama &amp; kontak</h2>
+  <p class="sub">Brand atau teman yang mau kolaborasi, langsung hubungi ya.</p>
+  <div class="btns">
+    <a class="btn" id="wa" href="#">Chat WhatsApp</a>
+    <a class="btn ghost" id="ig" href="#">Instagram</a>
+    <a class="btn ghost" id="tt" href="#">TikTok</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links"><a href="#produk">Produk</a><a href="#warna">Palet</a><a href="#kontak">Kontak</a></div>
+    <div>© 2026 <span data-name>Namamu</span> · Halaman ini berisi link affiliate.</div>
+  </div>
+</footer>
+
+<script>
+// ====== EDIT BAGIAN INI ======
+var CONFIG = {
+  name: "Namamu",
+  whatsapp: "6281234567890",              // nomor tanpa + dan tanpa 0 di depan
+  instagram: "https://www.instagram.com/usernamekamu",
+  tiktok: "https://www.tiktok.com/@usernamekamu"
+};
+// kategori: skincare | makeup | batik | kemeja
+// url: ganti "#" dengan link affiliate-mu. store: nama toko resmi.
+var PRODUCTS = [
+  {cat:"skincare", name:"Contoh: Gentle Cleanser", note:"Pembersih lembut untuk kulit sensitif", store:"Official Store", url:"#"},
+  {cat:"skincare", name:"Contoh: Serum Niacinamide", note:"Bantu menyamarkan kemerahan", store:"Official Store", url:"#"},
+  {cat:"skincare", name:"Contoh: Sunscreen SPF 50", note:"Tanpa white cast, nyaman dipakai harian", store:"Official Store", url:"#"},
+  {cat:"makeup", name:"Contoh: Lipstik Fuchsia", note:"Shade: cool pink jernih", store:"Official Store", url:"#"},
+  {cat:"makeup", name:"Contoh: Blush Pink Dingin", note:"Shade: rose pink, bukan peach", store:"Official Store", url:"#"},
+  {cat:"makeup", name:"Contoh: Eyeliner Hitam", note:"Garis tegas untuk kontras tinggi", store:"Official Store", url:"#"},
+  {cat:"batik", name:"Contoh: Batik Navy Motif Kawung", note:"Size S–L, bahan katun primisima", store:"Official Store", url:"#"},
+  {cat:"batik", name:"Contoh: Batik Indigo Hitam", note:"Cocok untuk kondangan & kantor", store:"Official Store", url:"#"},
+  {cat:"kemeja", name:"Contoh: Kemeja Linen Putih", note:"Putih bersih, adem dipakai seharian", store:"Official Store", url:"#"},
+  {cat:"kemeja", name:"Contoh: Kemeja Katun Navy", note:"Potongan regular, mudah dipadukan", store:"Official Store", url:"#"},
+  {cat:"kemeja", name:"Contoh: Kemeja Linen Biru Es", note:"Warna jernih yang mencerahkan wajah", store:"Official Store", url:"#"}
+];
+var CATS = {
+  semua:{label:"Semua"},
+  skincare:{label:"Skincare",emoji:"🧴",bg:"linear-gradient(135deg,#DCEBFA,#F6D5E8)"},
+  makeup:{label:"Makeup",emoji:"💄",bg:"linear-gradient(135deg,#F6D5E8,#E7B1D2)"},
+  batik:{label:"Batik",emoji:"🪷",bg:"linear-gradient(135deg,#1B2A5C,#0B1B3A)"},
+  kemeja:{label:"Kemeja Katun & Linen",emoji:"👔",bg:"linear-gradient(135deg,#FFFFFF,#CDE6F7)"}
+};
+var PALETTE = [
+  ["Hitam","#0A0A0A"],["Putih Optik","#FFFFFF"],["Navy","#1B2A5C"],["Royal Blue","#1F4FCC"],
+  ["Biru Es","#CDE6F7"],["Pink Es","#F6D5E8"],["Fuchsia","#D1157E"],["Emerald","#00785A"],
+  ["Burgundy","#7A1535"],["Charcoal","#36393F"]
+];
+// ====== SELESAI ======
+
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e}
+var active="semua";
+function renderChips(){
+  var box=document.getElementById("chips");box.innerHTML="";
+  Object.keys(CATS).forEach(function(k){
+    var b=el("button","chip",CATS[k].label);b.type="button";
+    b.setAttribute("aria-pressed",k===active);
+    b.onclick=function(){active=k;renderChips();renderGrid()};
+    box.appendChild(b);
+  });
+}
+function renderGrid(){
+  var g=document.getElementById("grid");g.innerHTML="";
+  var list=PRODUCTS.filter(function(p){return active==="semua"||p.cat===active});
+  if(!list.length){g.appendChild(el("div","empty","Belum ada produk di kategori ini."));return}
+  list.forEach(function(p){
+    var c=CATS[p.cat],card=el("div","card");
+    var t=el("div","thumb",c.emoji);t.style.background=c.bg;
+    var b=el("div","body");
+    b.appendChild(el("div","tag",c.label));
+    b.appendChild(el("h3",null,p.name));
+    b.appendChild(el("p",null,p.note));
+    var a=el("a","btn","Beli di "+p.store);
+    a.href=p.url;a.target="_blank";a.rel="noopener sponsored nofollow";
+    b.appendChild(a);card.appendChild(t);card.appendChild(b);g.appendChild(card);
+  });
+}
+function renderSwatches(){
+  var s=document.getElementById("swatches");
+  PALETTE.forEach(function(c){
+    var d=el("div","sw"),i=el("i");i.style.background=c[1];
+    var sp=el("span");sp.appendChild(el("b",null,c[0]));sp.appendChild(document.createTextNode(c[1]));
+    d.appendChild(i);d.appendChild(sp);s.appendChild(d);
+  });
+}
+document.querySelectorAll("[data-name]").forEach(function(n){n.textContent=CONFIG.name});
+document.getElementById("wa").href="https://wa.me/"+CONFIG.whatsapp;
+document.getElementById("ig").href=CONFIG.instagram;
+document.getElementById("tt").href=CONFIG.tiktok;
+renderChips();renderGrid();renderSwatches();
+</script>
+</body>
+</html>
